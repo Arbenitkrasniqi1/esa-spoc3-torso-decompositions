@@ -1,0 +1,14 @@
+instance,algorithm,seconds,evaluated,value
+small-graph,random_search,0.288248,1,199.0
+small-graph,random_search,0.851297,3,87.0
+small-graph,random_search,2.887258,10,72.0
+small-graph,random_search,3.110335,11,61.0
+small-graph,greedy_min_degree,0.077953,0,0.0
+small-graph,randomized_greedy_search,0.057853,0,0.0
+small-graph,clique_prefix_optimizer,0.057992,0,0.0
+medium-graph,greedy_min_degree,1.315676,0,0.0
+medium-graph,randomized_greedy_search,1.028844,0,0.0
+medium-graph,clique_prefix_optimizer,1.013342,0,0.0
+large-graph,greedy_min_degree,12.852628,0,0.0
+large-graph,randomized_greedy_search,9.601296,0,0.0
+large-graph,clique_prefix_optimizer,13.681743,0,0.0

@@ -1,0 +1,13 @@
+instance,algorithm,seconds,peak_mb,evaluated,pruned,pruned_pct,fitness,solutions,hv
+small-graph,random_search,5.136,0.554,18,0,0.0,61.0,7,457491.0
+small-graph,greedy_min_degree,3.8627,1.364,20,1337,98.53,0.0,20,651589.0
+small-graph,randomized_greedy_search,8.8961,1.588,20,52903,99.96,0.0,20,652967.0
+small-graph,clique_prefix_optimizer,8.8475,1.555,20,256453,99.99,0.0,20,654264.0
+medium-graph,random_search,5.1427,0.242,0,51,100.0,,0,0.0
+medium-graph,greedy_min_degree,9.6539,9.057,20,1379,98.57,16.0,20,341980.0
+medium-graph,randomized_greedy_search,14.2209,13.817,20,8374,99.76,16.0,20,352204.0
+medium-graph,clique_prefix_optimizer,14.129,13.076,20,8374,99.76,15.0,20,359027.0
+large-graph,random_search,5.034,0.288,0,101,100.0,,0,0.0
+large-graph,greedy_min_degree,48.7114,70.322,20,2406,99.18,30.0,20,123062.0
+large-graph,randomized_greedy_search,50.7749,75.376,20,2406,99.18,30.0,20,123062.0
+large-graph,clique_prefix_optimizer,79.4488,83.364,20,7258,99.73,21.0,20,649223.0
