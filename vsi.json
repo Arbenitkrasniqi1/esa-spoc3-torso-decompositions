@@ -1,0 +1,30 @@
+{
+  "slug": "torso-decompositions",
+  "title": "Torso Decompositions",
+  "kind": "esa",
+  "source": "https://optimise.esa.int/challenge/spoc-3-torso-decompositions/About",
+  "summary": "Bi-objective graph problem: choose a vertex ordering + threshold t to maximise torso size and minimise torso width (fill-in out-degree). Submit up to 20 vectors, scored by hypervolume.",
+  "challenge_id": "spoc-3-torso-decompositions",
+  "problem_ids": [
+    "small-graph",
+    "medium-graph",
+    "large-graph"
+  ],
+  "data": [
+    "https://api.optimize.esa.int/data/spoc3/torso/easy.gr",
+    "https://api.optimize.esa.int/data/spoc3/torso/medium.gr",
+    "https://api.optimize.esa.int/data/spoc3/torso/hard.gr"
+  ],
+  "udp": {
+    "small-graph": "https://api.optimize.esa.int/media/problems/spoc-3-torso-decompositions-small-graph-1711380312223.py",
+    "medium-graph": "https://api.optimize.esa.int/media/problems/spoc-3-torso-decompositions-medium-graph-1711380328535.py",
+    "large-graph": "https://api.optimize.esa.int/media/problems/spoc-3-torso-decompositions-large-graph-1711380341869.py"
+  },
+  "requires": [
+    "numpy",
+    "matplotlib",
+    "torch",
+    "loguru",
+    "pygmo"
+  ]
+}
